@@ -193,7 +193,7 @@ alice-vr = { git = "https://github.com/ext-sakamoro/ALICE-VR", branch = "main", 
 # 2026-03 batch 2: Application
 
 # 2026-03 batch 2: Compute extended
-alice-game-engine = { git = "https://github.com/ext-sakamoro/ALICE-GameEngine", branch = "main", version = "0.6", default-features = false }
+alice-game-engine = { git = "https://github.com/ext-sakamoro/ALICE-GameEngine", branch = "main", version = "0.7", default-features = false }
 
 # 2026-03 batch 2: IoT extended
 
