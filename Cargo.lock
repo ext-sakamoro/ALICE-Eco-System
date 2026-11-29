@@ -600,8 +600,8 @@ dependencies = [
 
 [[package]]
 name = "alice-game-engine"
-version = "0.6.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-GameEngine?branch=main#4719e14bb8f26d0b64c8cd915222d251b3a085ab"
+version = "0.7.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-GameEngine?branch=main#202e35878b0c097fa20bc588a06a9c1bd0b09309"
 dependencies = [
  "alice-sdf",
  "glam",
