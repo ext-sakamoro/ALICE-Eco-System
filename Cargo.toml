@@ -22,7 +22,7 @@ alice-cache = { git = "https://github.com/ext-sakamoro/ALICE-Cache", branch = "m
 
 # Game Engine Pipeline
 alice-physics = { git = "https://github.com/ext-sakamoro/ALICE-Physics", branch = "main", version = "4" }
-alice-sync = { git = "https://github.com/ext-sakamoro/ALICE-Sync", branch = "main", version = "0.8", features = ["telemetry"] }
+alice-sync = { git = "https://github.com/ext-sakamoro/ALICE-Sync", branch = "main", version = "0.9", features = ["telemetry"] }
 
 # Crate bridges (Synth, VCS, Motion, RTOS, Kinematics, Font)
 alice-synth = { git = "https://github.com/ext-sakamoro/ALICE-Synth", branch = "main", version = "0.2.0-dev", features = ["std"] }
