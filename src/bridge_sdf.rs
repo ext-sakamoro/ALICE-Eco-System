@@ -694,7 +694,8 @@ pub struct Sdf2dViewDescriptor {
     pub content_hash: u64,
     /// Primitive type: 0=circle, 1=rect, `2=rounded_rect`, 3=line,
     ///   4=bezier, `5=font_glyph`, 6=boolean, 7=transform, 8=ring,
-    ///   `9=regular_polygon`, 10=star, 11=ellipse, 12=onion, `13=uneven_capsule`.
+    ///   `9=regular_polygon`, 10=star, 11=ellipse, 12=onion, `13=uneven_capsule`,
+    ///   `14=filled_outline`.
     pub primitive_type: u8,
     /// Estimated bounding width.
     pub bound_width: f32,
@@ -777,6 +778,20 @@ fn classify_sdf2d(node: &Sdf2dNode) -> (u8, f32, f32, bool) {
             let w = (a[0] + ra).max(b[0] + rb) - (a[0] - ra).min(b[0] - rb);
             let h = (a[1] + ra).max(b[1] + rb) - (a[1] - ra).min(b[1] - rb);
             (13, w, h, true)
+        }
+        Sdf2dNode::FilledOutline { contours } => {
+            // the box of the points of the contours that draw (3 points or more); none draws: 0 x 0
+            let mut lo = [f32::INFINITY; 2];
+            let mut hi = [f32::NEG_INFINITY; 2];
+            for p in contours.iter().filter(|c| c.len() >= 3).flatten() {
+                lo = [lo[0].min(p[0]), lo[1].min(p[1])];
+                hi = [hi[0].max(p[0]), hi[1].max(p[1])];
+            }
+            if lo[0] > hi[0] {
+                (14, 0.0, 0.0, true)
+            } else {
+                (14, hi[0] - lo[0], hi[1] - lo[1], true)
+            }
         }
     }
 }
@@ -1163,6 +1178,24 @@ mod tests {
         assert!((desc.bound_width - 7.0).abs() < f32::EPSILON);
         assert!((desc.bound_height - 4.0).abs() < f32::EPSILON);
         assert!(desc.is_leaf);
+    }
+
+    #[test]
+    fn test_sdf_2d_filled_outline_to_view_descriptor() {
+        // points from x -1 to 3 and y 0 to 2; the 2-point contour does not draw and is not boxed
+        let filled = Sdf2dNode::FilledOutline {
+            contours: vec![
+                vec![[-1.0, 0.0], [3.0, 0.0], [3.0, 2.0], [-1.0, 2.0]],
+                vec![[9.0, 9.0], [10.0, 9.0]],
+            ],
+        };
+        let desc = sdf_2d_to_view_descriptor(&filled);
+        assert_eq!(desc.primitive_type, 14);
+        assert!((desc.bound_width - 4.0).abs() < f32::EPSILON);
+        assert!((desc.bound_height - 2.0).abs() < f32::EPSILON);
+        assert!(desc.is_leaf);
+        let empty = sdf_2d_to_view_descriptor(&Sdf2dNode::FilledOutline { contours: vec![] });
+        assert_eq!((empty.bound_width, empty.bound_height), (0.0, 0.0));
     }
 
     #[test]
