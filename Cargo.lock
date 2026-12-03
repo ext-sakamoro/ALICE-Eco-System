@@ -191,7 +191,7 @@ dependencies = [
 [[package]]
 name = "alice-analytics"
 version = "0.7.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Analytics?branch=main#fd09b3e447107fb9a57750b8077b30fe696f9d6d"
+source = "git+https://github.com/ext-sakamoro/ALICE-Analytics?branch=main#0e0dd22f018a2b60c7811e1f5dac2e660f6382a3"
 dependencies = [
  "alice-det-math",
  "libm",
@@ -200,7 +200,7 @@ dependencies = [
 [[package]]
 name = "alice-api"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-API?branch=main#922a83de779bbe15bb5eae2c47642e4dcbe118f4"
+source = "git+https://github.com/ext-sakamoro/ALICE-API?branch=main#89cc6d671c76ee1d20a45212912d66d63725bd6e"
 dependencies = [
  "libc",
  "log",
@@ -209,7 +209,7 @@ dependencies = [
 [[package]]
 name = "alice-audio"
 version = "2.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Audio?branch=main#c56e3a27799be9ea41f54e2af19331edbc7f0596"
+source = "git+https://github.com/ext-sakamoro/ALICE-Audio?branch=main#c2eb2488200863adc8e0b99c3616af4c86a7bfb8"
 dependencies = [
  "alice-det-math",
 ]
@@ -217,7 +217,7 @@ dependencies = [
 [[package]]
 name = "alice-audit"
 version = "1.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Audit?branch=main#2890779ec1fb8b90c4b68d5f23d70af5f4fdaa42"
+source = "git+https://github.com/ext-sakamoro/ALICE-Audit?branch=main#178fbbdae3d8e8b43d428e0df1a7ed3159e1b065"
 dependencies = [
  "alice-sign",
 ]
@@ -225,11 +225,11 @@ dependencies = [
 [[package]]
 name = "alice-auth"
 version = "0.6.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Auth?branch=main#2a24fd7420335004dae4f409a16c578d9795834f"
+source = "git+https://github.com/ext-sakamoro/ALICE-Auth?branch=main#d147e940dfc2aef16f2a0a331bf790057a8673eb"
 dependencies = [
  "ed25519-dalek",
  "getrandom 0.2.17",
- "sha2",
+ "sha2 0.10.9",
  "subtle",
  "zeroize",
 ]
@@ -237,7 +237,7 @@ dependencies = [
 [[package]]
 name = "alice-automl"
 version = "1.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-AutoML?branch=main#ce790646566b94fbfc19980cca13c37793ceb856"
+source = "git+https://github.com/ext-sakamoro/ALICE-AutoML?branch=main#7aefd8fed791f27dec4bb01ad1980c6f95d3f0a5"
 
 [[package]]
 name = "alice-bio"
@@ -250,12 +250,12 @@ dependencies = [
 [[package]]
 name = "alice-ble"
 version = "1.0.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-BLE?branch=main#3dd6bb80597fa00f55b0b49aa9113dc05e4e3d45"
+source = "git+https://github.com/ext-sakamoro/ALICE-BLE?branch=main#d20c32f9b22852bc6a6b9b11a7ecb392fa192ed1"
 
 [[package]]
 name = "alice-bridge"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Bridge?branch=main#dd29df08751bd4ca6e613cab4582d4e013334738"
+source = "git+https://github.com/ext-sakamoro/ALICE-Bridge?branch=main#1a3a65ae474306e8bfa44220938c35d91cd6b0c7"
 dependencies = [
  "futures-util",
  "reqwest",
@@ -271,7 +271,7 @@ dependencies = [
 [[package]]
 name = "alice-browser"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Browser?branch=main#359aeac6bb29eb8a862c5b1c4b094c164747132c"
+source = "git+https://github.com/ext-sakamoro/ALICE-Browser?branch=main#0b682fc2921d5ced163d2da9a0a819839f21d4d4"
 dependencies = [
  "eframe",
  "egui 0.29.1",
@@ -287,12 +287,12 @@ dependencies = [
 [[package]]
 name = "alice-browser-secure"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Browser-Secure?branch=main#f0aa4877e9e665968be1794540edeba83856d05f"
+source = "git+https://github.com/ext-sakamoro/ALICE-Browser-Secure?branch=main#02cfc3f09a1fdd8ff307f02e004bf0d2de48d615"
 
 [[package]]
 name = "alice-cache"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Cache?branch=main#4386d84c2c299e1e3511f70a82c2ab03535c4ce7"
+source = "git+https://github.com/ext-sakamoro/ALICE-Cache?branch=main#b5d7d1a07aabb7ca7f89d66b9b106a7719918310"
 dependencies = [
  "hashbrown 0.14.5",
  "parking_lot",
@@ -308,7 +308,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Camera?branch=main#d0586adc9
 [[package]]
 name = "alice-cdn"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-CDN?branch=main#af01fe46adcc780228d052f0978732de7ac29624"
+source = "git+https://github.com/ext-sakamoro/ALICE-CDN?branch=main#df5dc05cdf0aeae259c6551b3a39e3b64e939691"
 dependencies = [
  "alice-det-math",
 ]
@@ -329,7 +329,7 @@ dependencies = [
 [[package]]
 name = "alice-cloud-gateway"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Cloud-Gateway?branch=main#ded2872d0f5c110e38dc7ad2f9d8bef2cb4ed681"
+source = "git+https://github.com/ext-sakamoro/ALICE-Cloud-Gateway?branch=main#cabb0e599bfca5c46539f5b1eec71ee6dfdd8b03"
 dependencies = [
  "alice-analytics",
  "alice-cache",
@@ -347,7 +347,7 @@ dependencies = [
 [[package]]
 name = "alice-codec"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Codec?branch=main#ce42348e1d1d40129950bc271f2979d9a398430d"
+source = "git+https://github.com/ext-sakamoro/ALICE-Codec?branch=main#6c19b7ee28623e4f6c642e5976fb2b44103f1250"
 dependencies = [
  "alice-det-math",
  "libm",
@@ -356,12 +356,12 @@ dependencies = [
 [[package]]
 name = "alice-compiler"
 version = "2.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Compiler?branch=main#8de0af532bd2afe668ab40e670467c1a08b9779c"
+source = "git+https://github.com/ext-sakamoro/ALICE-Compiler?branch=main#2e927b9bbc46fb4722054351560ca9d630726cc6"
 
 [[package]]
 name = "alice-container"
 version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Container?branch=main#aac486071a512609a2cfd149203337fac89920bf"
+source = "git+https://github.com/ext-sakamoro/ALICE-Container?branch=main#6c031d8be8cc028ff8fcf3feb653662f7be0cd51"
 dependencies = [
  "alice-sign",
  "libc",
@@ -370,15 +370,15 @@ dependencies = [
 [[package]]
 name = "alice-crm"
 version = "1.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-CRM?branch=main#c6e333da5b4c4961293ca2f64c6f4ab1f87b6557"
+source = "git+https://github.com/ext-sakamoro/ALICE-CRM?branch=main#6f17475e083f32863b6b1c20dea827a8e7062c16"
 dependencies = [
  "alice-sign",
 ]
 
 [[package]]
 name = "alice-crypto"
-version = "0.7.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Crypto?branch=main#2338f890e6460430885eb9d402a600581adc437b"
+version = "0.7.1"
+source = "git+https://github.com/ext-sakamoro/ALICE-Crypto?branch=main#59e665a75e7e7aea0473221904be9800836a996a"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -388,7 +388,7 @@ dependencies = [
  "getrandom 0.2.17",
  "hkdf",
  "hmac",
- "sha2",
+ "sha2 0.10.9",
  "x25519-dalek",
  "zeroize",
 ]
@@ -396,7 +396,7 @@ dependencies = [
 [[package]]
 name = "alice-datashield"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-DataShield?branch=main#b707aef8159efef9ddb8288757d797ea389058dc"
+source = "git+https://github.com/ext-sakamoro/ALICE-DataShield?branch=main#1907bf0d4d37ddef5dfb24b5be0b6fa173859980"
 dependencies = [
  "alice-crypto",
 ]
@@ -404,7 +404,7 @@ dependencies = [
 [[package]]
 name = "alice-db"
 version = "0.7.2"
-source = "git+https://github.com/ext-sakamoro/ALICE-DB?branch=main#52495f911881917fe11f474c4907dbecf3c715bf"
+source = "git+https://github.com/ext-sakamoro/ALICE-DB?branch=main#11642bc5b62e9f7de084e9e8e138fdad91b24e37"
 dependencies = [
  "alice-det-math",
  "alice-serial",
@@ -426,7 +426,7 @@ dependencies = [
 [[package]]
 name = "alice-det-math"
 version = "0.6.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#ae6dd20d6d037168d245c602fed295f90abb016e"
+source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#a53d1d18f43f3777cf8aa43d98b5066efd311cf5"
 dependencies = [
  "bytemuck",
  "wide",
@@ -440,7 +440,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-DLP?branch=main#ec36661f2609
 [[package]]
 name = "alice-dns"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-DNS?branch=main#2427f1165bef2c1d694d6b44ae70244dd0603d2b"
+source = "git+https://github.com/ext-sakamoro/ALICE-DNS?branch=main#4fda3c7691360b557dce48ad1db57c019d2cbead"
 dependencies = [
  "alice-cache",
  "alice-sign",
@@ -538,14 +538,14 @@ dependencies = [
  "criterion",
  "libasp",
  "serde_json",
- "sha2",
+ "sha2 0.10.9",
  "tempfile",
 ]
 
 [[package]]
 name = "alice-edge"
 version = "0.5.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Edge?branch=main#f57d5172dac58704d99d2a756dd08d658cfb277b"
+source = "git+https://github.com/ext-sakamoro/ALICE-Edge?branch=main#099d21338d7e5e8500f0b131d87182708681daee"
 dependencies = [
  "alice-det-math",
  "alice-zip",
@@ -562,7 +562,7 @@ dependencies = [
 [[package]]
 name = "alice-ephemeris"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#f3b48208bfc50f4dbdae6abe1970af1e49e0f796"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#538e33ce251c4043e28855dd056f4fbbe459d144"
 dependencies = [
  "alice-det-math",
  "alice-ephemeris-os-local",
@@ -571,7 +571,7 @@ dependencies = [
 [[package]]
 name = "alice-ephemeris-os-local"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#f3b48208bfc50f4dbdae6abe1970af1e49e0f796"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#538e33ce251c4043e28855dd056f4fbbe459d144"
 dependencies = [
  "libc",
  "windows-sys 0.59.0",
@@ -580,7 +580,7 @@ dependencies = [
 [[package]]
 name = "alice-erp"
 version = "1.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-ERP?branch=main#fcf6166b004985dfc822c46a0e99ceceb267e2ac"
+source = "git+https://github.com/ext-sakamoro/ALICE-ERP?branch=main#e74a6b4a67cc175b82d1314d5a8c8464894b31ff"
 dependencies = [
  "alice-sign",
 ]
@@ -593,7 +593,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-FileSystem?branch=main#7604a
 [[package]]
 name = "alice-fix"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-FIX?branch=main#76a78d0087992aff3a489b1b4223018026c547de"
+source = "git+https://github.com/ext-sakamoro/ALICE-FIX?branch=main#38194b8d3150e755abe09072d76913326986369e"
 dependencies = [
  "alice-ledger",
 ]
@@ -601,7 +601,7 @@ dependencies = [
 [[package]]
 name = "alice-game-engine"
 version = "0.7.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-GameEngine?branch=main#202e35878b0c097fa20bc588a06a9c1bd0b09309"
+source = "git+https://github.com/ext-sakamoro/ALICE-GameEngine?branch=main#94c5f33bcdda3464b5ef904901a48ac5133a4477"
 dependencies = [
  "alice-sdf",
  "glam",
@@ -620,7 +620,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-GAN?branch=main#235df87eff92
 [[package]]
 name = "alice-grpc"
 version = "1.0.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-gRPC?branch=main#99f09cf83d637d8f66c5e6d6fdb64d2eae9ad7ae"
+source = "git+https://github.com/ext-sakamoro/ALICE-gRPC?branch=main#1e1ae61d20b4ad7a6e63bfc71ef552730ef04e71"
 
 [[package]]
 name = "alice-history"
@@ -633,7 +633,7 @@ dependencies = [
 [[package]]
 name = "alice-hrm"
 version = "1.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-HRM?branch=main#97d1001eed267d5fb87a17a8fb72df4165ad00a4"
+source = "git+https://github.com/ext-sakamoro/ALICE-HRM?branch=main#4b07eea6c08d1f49fe900a6992788dcb59bdf0ac"
 dependencies = [
  "alice-sign",
 ]
@@ -641,12 +641,12 @@ dependencies = [
 [[package]]
 name = "alice-http"
 version = "1.0.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-HTTP?branch=main#3d1ad91b22f6920b975e37e1cd358a4cd6537d40"
+source = "git+https://github.com/ext-sakamoro/ALICE-HTTP?branch=main#d448ad8a2877ffe220510019246c8a63bc24e76e"
 
 [[package]]
 name = "alice-identity"
-version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Identity?branch=main#78e2d280bd60a689a9cd329766255ac2818a4910"
+version = "5.0.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Identity?branch=main#7ba76ef88761d9b9a91ee3eae0428895ad863ccc"
 dependencies = [
  "alice-crypto",
  "alice-sign",
@@ -655,15 +655,15 @@ dependencies = [
 [[package]]
 name = "alice-kinematics"
 version = "0.4.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Kinematics?branch=main#af4cc410d5eeaf13f3bc49b01ec010d5b197eda3"
+source = "git+https://github.com/ext-sakamoro/ALICE-Kinematics?branch=main#677cdb5a48d86f1d410d104516e90bbec6cb17a6"
 dependencies = [
  "alice-det-math",
 ]
 
 [[package]]
 name = "alice-ledger"
-version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ledger?branch=main#44097c31245d895fbdf3aee2685625d2983cbbb4"
+version = "0.4.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ledger?branch=main#9721ec555a478b7c7ca09c0f03fe3438a11d95e8"
 dependencies = [
  "alice-sign",
  "alice-sync",
@@ -672,7 +672,7 @@ dependencies = [
 [[package]]
 name = "alice-legal"
 version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Legal?branch=main#3e28bdc1b7afe045159f9c93e8fe8731a226b529"
+source = "git+https://github.com/ext-sakamoro/ALICE-Legal?branch=main#26ed5762440604a748c29389772c5b944cf95ae3"
 dependencies = [
  "alice-sign",
  "alice-zip",
@@ -686,7 +686,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Legal-AI?branch=main#45f5367
 [[package]]
 name = "alice-llm"
 version = "5.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LLM?branch=main#e8b8a1dfacf2fb707e9447f81cd2d55cf6c98773"
+source = "git+https://github.com/ext-sakamoro/ALICE-LLM?branch=main#1f1b53cb002f2fb18bc2d5ba0df736dfec5e6040"
 dependencies = [
  "alice-det-math",
 ]
@@ -694,7 +694,7 @@ dependencies = [
 [[package]]
 name = "alice-lms"
 version = "1.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LMS?branch=main#06c1d28d45e11ed51e6966fae97874b6ebdfae16"
+source = "git+https://github.com/ext-sakamoro/ALICE-LMS?branch=main#6079dbbb39927e0d1d65a1066969e92e242ea500"
 dependencies = [
  "alice-sign",
 ]
@@ -702,7 +702,7 @@ dependencies = [
 [[package]]
 name = "alice-lol"
 version = "0.5.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#c70a92884d85484c0319dce0072ba1231603cd9a"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
 dependencies = [
  "alice-det-math",
  "alice-lol-layout",
@@ -710,22 +710,22 @@ dependencies = [
  "alice-sdf",
  "alice-zip",
  "glam",
- "sha2",
+ "sha2 0.10.9",
  "stacker",
 ]
 
 [[package]]
 name = "alice-lol-layout"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#c70a92884d85484c0319dce0072ba1231603cd9a"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
 dependencies = [
- "sha2",
+ "sha2 0.10.9",
 ]
 
 [[package]]
 name = "alice-lol-macro"
 version = "0.4.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#c70a92884d85484c0319dce0072ba1231603cd9a"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -735,12 +735,12 @@ dependencies = [
 [[package]]
 name = "alice-lora"
 version = "1.0.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-LoRa?branch=main#741bf338285822279be5638c31d3809bf5819244"
+source = "git+https://github.com/ext-sakamoro/ALICE-LoRa?branch=main#3f5b65e039d54c9c1bab3c6edea5601937d1e342"
 
 [[package]]
 name = "alice-ml"
 version = "0.4.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-ML?branch=main#f3cccc24e63bff90919e278a41d88b1e41c3383a"
+source = "git+https://github.com/ext-sakamoro/ALICE-ML?branch=main#68ee5a5efed8ea83eab9fe563d3145caac83eb42"
 dependencies = [
  "alice-det-math",
  "libm",
@@ -762,7 +762,7 @@ dependencies = [
 [[package]]
 name = "alice-navigation"
 version = "1.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Navigation?branch=main#00246500759f37f54e79d00ddc020cf66d0872b3"
+source = "git+https://github.com/ext-sakamoro/ALICE-Navigation?branch=main#0e746900efa38e7f081613206268773d03f365c5"
 dependencies = [
  "alice-det-math",
 ]
@@ -780,7 +780,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-ObjectStore?branch=main#0e9c
 [[package]]
 name = "alice-optics"
 version = "1.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Optics?branch=main#d926ca732e83f0ed155b32fb633fb98f96466e27"
+source = "git+https://github.com/ext-sakamoro/ALICE-Optics?branch=main#0c2ad10bbf958745e991e49eed085b796f37e67d"
 
 [[package]]
 name = "alice-parser"
@@ -790,7 +790,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Parser?branch=main#c973565eb
 [[package]]
 name = "alice-physics"
 version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#492ed114018ea151f9d9d58964a1b5f406db1d7a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#073170faf507ccd74a60de8dec2582f01bc8b048"
 dependencies = [
  "alice-physics-core",
 ]
@@ -798,20 +798,21 @@ dependencies = [
 [[package]]
 name = "alice-physics-core"
 version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#492ed114018ea151f9d9d58964a1b5f406db1d7a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#073170faf507ccd74a60de8dec2582f01bc8b048"
 dependencies = [
  "alice-det-math",
- "sha2",
+ "sha2 0.10.9",
 ]
 
 [[package]]
 name = "alice-presence"
-version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Presence?branch=main#3017631756d0c2b131434f9649ca45c1e713cf6d"
+version = "0.3.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Presence?branch=main#da49d09892d869da5eb2286eb3d9feb14e8ebafa"
 dependencies = [
+ "alice-det-math",
+ "alice-sign",
  "blake3",
- "ed25519-dalek",
- "rand_core 0.6.4",
+ "rand_core 0.10.1",
 ]
 
 [[package]]
@@ -822,7 +823,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Proxy?branch=main#e418016a86
 [[package]]
 name = "alice-queue"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Queue?branch=main#6c95b14606087684bc35b90721d2088bed02f052"
+source = "git+https://github.com/ext-sakamoro/ALICE-Queue?branch=main#d0d3e93d5be7eede05d076e8438ac643a8752b40"
 dependencies = [
  "alice-sign",
  "blake3",
@@ -831,8 +832,8 @@ dependencies = [
 
 [[package]]
 name = "alice-risk"
-version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Risk?branch=main#5282d140e6acdca8489566bc4f97ab12fefa0563"
+version = "0.3.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Risk?branch=main#7c2c3d6e5cc8000ca7bfcb55e8cd8785fb079d6e"
 dependencies = [
  "alice-ledger",
  "alice-sign",
@@ -841,12 +842,12 @@ dependencies = [
 [[package]]
 name = "alice-rtos"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-RTOS?branch=main#b890a0cfa27dd0f93cb7a48b39add44f5aa5b11f"
+source = "git+https://github.com/ext-sakamoro/ALICE-RTOS?branch=main#a3e1c532b0391118fc0925b12d14c7b9efe9fe58"
 
 [[package]]
 name = "alice-sdf"
 version = "7.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-SDF?branch=main#4accaad56d0c8575dba8c466297b806edb026e20"
+source = "git+https://github.com/ext-sakamoro/ALICE-SDF?branch=main#824beb95a7290e1b3f697fd416ef8f55f7341064"
 dependencies = [
  "alice-det-math",
  "alice-zip",
@@ -860,7 +861,7 @@ dependencies = [
  "rayon",
  "serde",
  "serde_json",
- "sha2",
+ "sha2 0.10.9",
  "thiserror 2.0.21",
  "wgpu 24.0.5",
  "wide",
@@ -869,7 +870,7 @@ dependencies = [
 [[package]]
 name = "alice-search"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Search?branch=main#e5432769d73eb366fc1b5410059962b5984ad02a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Search?branch=main#6a2ee0d727e85bdbba8069d3d6c6d3117cfa51d5"
 
 [[package]]
 name = "alice-serial"
@@ -882,38 +883,39 @@ dependencies = [
 [[package]]
 name = "alice-settlement"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Settlement?branch=main#3098aa6091f88ae67edc259c3ab9bdfc194e19f4"
+source = "git+https://github.com/ext-sakamoro/ALICE-Settlement?branch=main#9bc77e63681e3c582f03bebbfaaee3dc605bd305"
 dependencies = [
  "alice-sign",
 ]
 
 [[package]]
 name = "alice-sign"
-version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Sign?branch=main#8322e392acd5006b59e042f5c6b2adab6deaee04"
+version = "0.3.1"
+source = "git+https://github.com/ext-sakamoro/ALICE-Sign?branch=main#69aa2e709701082b4e1c4ebcd96be385edc7716b"
 dependencies = [
  "ed25519-dalek",
- "sha2",
+ "rand_core 0.10.1",
+ "sha2 0.11.3",
 ]
 
 [[package]]
 name = "alice-signal"
-version = "1.5.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Signal?branch=main#ac0f9b1ec8e478209b00983b517ffc2598546f7f"
+version = "2.0.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Signal?branch=main#2cbb2b7a6e55ddcfeb0d77b496b4b13113d237f1"
 dependencies = [
  "alice-det-math",
- "ed25519-dalek",
+ "alice-sign",
 ]
 
 [[package]]
 name = "alice-simd"
 version = "2.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-SIMD?branch=main#0079bc30e468bc824daf44a9dc258bded1938fbf"
+source = "git+https://github.com/ext-sakamoro/ALICE-SIMD?branch=main#3eb31e2a58d0e03a4a793c0ff20568c69c9d072a"
 
 [[package]]
 name = "alice-space"
 version = "0.8.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Space?branch=main#0af598ea552b80800cc5d4ede845aa76bcf90cf6"
+source = "git+https://github.com/ext-sakamoro/ALICE-Space?branch=main#4db3762be5dd37d8089bdb25a51d012f66396d65"
 dependencies = [
  "alice-det-math",
  "alice-ephemeris",
@@ -926,8 +928,8 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Swarm?branch=main#481e7d79f5
 
 [[package]]
 name = "alice-sync"
-version = "0.8.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Sync?branch=main#118d19eb8baf576d714a6eab41c670721bc84f96"
+version = "0.10.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Sync?branch=main#9a3d82d3c1fa1c892196e76fcbdcdac5abaa672a"
 dependencies = [
  "alice-db",
  "alice-identity",
@@ -940,7 +942,7 @@ dependencies = [
 [[package]]
 name = "alice-synth"
 version = "0.2.0-dev"
-source = "git+https://github.com/ext-sakamoro/ALICE-Synth?branch=main#3f60bf5295a48ede7508fcd05ec0bdceaaf5d5d6"
+source = "git+https://github.com/ext-sakamoro/ALICE-Synth?branch=main#c1b575fa9dca1fc0df900cccaab461f84461a11c"
 
 [[package]]
 name = "alice-terraform"
@@ -950,7 +952,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Terraform?branch=main#b7e2ee
 [[package]]
 name = "alice-text"
 version = "3.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Text?branch=main#f1291307a2eb3e7375612d6feb04ab347e3e8cf8"
+source = "git+https://github.com/ext-sakamoro/ALICE-Text?branch=main#3ed5dc3672c63ec945a169934199cda5e6f1cf05"
 dependencies = [
  "alice-ephemeris",
  "alice-serial",
@@ -971,12 +973,12 @@ dependencies = [
 [[package]]
 name = "alice-text-compression"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Text-Compression?branch=main#16fc7b21ccbde36e246be3025d26bedd72f10d8c"
+source = "git+https://github.com/ext-sakamoro/ALICE-Text-Compression?branch=main#8ddce7f8dc29cbc47e808ab9bbbe29a88ac07c69"
 
 [[package]]
 name = "alice-token"
 version = "1.0.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-Token?branch=main#fc1bbc8b7f4ee669615949e6097b8a43da209c9d"
+source = "git+https://github.com/ext-sakamoro/ALICE-Token?branch=main#41c9734f5fb49c77d43f6bce516c2c68441dbd3f"
 dependencies = [
  "alice-serial",
  "base64 0.22.1",
@@ -989,9 +991,10 @@ dependencies = [
 [[package]]
 name = "alice-train"
 version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Train?branch=main#0a83dd9a5f6ff8e9b4e7056a6d1f23d3a627ce2b"
+source = "git+https://github.com/ext-sakamoro/ALICE-Train?branch=main#0ce53af40727aa176d04a43d87367c4494f257a2"
 dependencies = [
  "alice-ml",
+ "alice-zip",
  "libc",
  "memmap2",
  "mimalloc",
@@ -999,14 +1002,14 @@ dependencies = [
  "rayon",
  "serde",
  "serde_json",
- "zip",
 ]
 
 [[package]]
 name = "alice-trt"
 version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-TRT?branch=main#dc9f93cfdbaa91657450de13464f1e268e507796"
+source = "git+https://github.com/ext-sakamoro/ALICE-TRT?branch=main#729ff40d9ca7f1bb5e086131d4af1d3173c65e2b"
 dependencies = [
+ "alice-det-math",
  "alice-ml",
  "bytemuck",
  "pollster",
@@ -1016,7 +1019,7 @@ dependencies = [
 [[package]]
 name = "alice-vcs"
 version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-VCS?branch=main#d1c287b985491584b1034b651c95b6bb81793887"
+source = "git+https://github.com/ext-sakamoro/ALICE-VCS?branch=main#69e343a8b022ca8e2f668f3dff8a7986c3061b10"
 dependencies = [
  "alice-sign",
 ]
@@ -1029,7 +1032,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Video?branch=main#7939d0ba17
 [[package]]
 name = "alice-view"
 version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-View?branch=main#32012a4fada4fbfbf5c50f118106c6aca6b2ad8d"
+source = "git+https://github.com/ext-sakamoro/ALICE-View?branch=main#f8f5de4ef45019414f3982223f137c80f5ff9f31"
 dependencies = [
  "alice-ephemeris",
  "alice-lol",
@@ -1065,7 +1068,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-VM?branch=main#f9ced29f714ac
 [[package]]
 name = "alice-voice"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Voice?branch=main#256a46dee341badcae8b6dea8ed16c79e0afdc11"
+source = "git+https://github.com/ext-sakamoro/ALICE-Voice?branch=main#5884afe774cb82f431b3c6271347b77bf8a09f74"
 dependencies = [
  "rayon",
  "serde",
@@ -1085,13 +1088,13 @@ source = "git+https://github.com/ext-sakamoro/ALICE-WAF?branch=main#a7bc20a4894b
 
 [[package]]
 name = "alice-websocket"
-version = "3.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-WebSocket?branch=main#705a5aa0b299b88dc697526d162ab3b5cf4a77d8"
+version = "3.1.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-WebSocket?branch=main#f153320a567c22e3c0d2f73c63aa5030db453289"
 
 [[package]]
 name = "alice-zip"
 version = "0.12.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Zip?branch=main#b1743e656d0798e1297bca47d6b78f551d26e0ef"
+source = "git+https://github.com/ext-sakamoro/ALICE-Zip?branch=main#eccd29bd55eef3644633f00642a63b8e92c27c87"
 dependencies = [
  "alice-det-math",
  "crc",
@@ -1100,7 +1103,7 @@ dependencies = [
  "lzma-rs",
  "rand 0.8.8",
  "rand_chacha 0.3.1",
- "sha2",
+ "sha2 0.10.9",
 ]
 
 [[package]]
@@ -1680,7 +1683,7 @@ dependencies = [
  "arrayvec",
  "cc",
  "cfg-if",
- "constant_time_eq 0.4.2",
+ "constant_time_eq",
  "cpufeatures 0.3.1",
  "digest 0.11.3",
 ]
@@ -2098,25 +2101,10 @@ dependencies = [
 ]
 
 [[package]]
-name = "const-oid"
-version = "0.9.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
-
-[[package]]
 name = "constant_time_eq"
 version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3d52eff69cd5e647efe296129160853a42795992097e8af39800e1060caeea9b"
-
-[[package]]
-name = "constant_time_eq"
-version = "0.6.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9eb6feb175df65d0a3ccd3e73484e940d0ac664e8034f0519fd49a93db3071d9"
-dependencies = [
- "rustversion",
-]
 
 [[package]]
 name = "core-foundation"
@@ -2334,6 +2322,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453"
 dependencies = [
  "hybrid-array",
+ "rand_core 0.10.1",
 ]
 
 [[package]]
@@ -2385,15 +2374,16 @@ checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 
 [[package]]
 name = "curve25519-dalek"
-version = "4.1.3"
+version = "5.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "97fb8b7c4503de7d6ae7b42ab72a5a59857b4c937ec27a3d4539dba95b5ab2be"
+checksum = "94c1aa5a9b7626ed65ac0cf5ea9d4f1547af89017fbac20bd4de40022fff516f"
 dependencies = [
  "cfg-if",
- "cpufeatures 0.2.17",
+ "cpufeatures 0.3.1",
  "curve25519-dalek-derive",
- "digest 0.10.7",
+ "digest 0.11.3",
  "fiat-crypto",
+ "rand_core 0.10.1",
  "rustc_version",
  "subtle",
  "zeroize",
@@ -2415,16 +2405,6 @@ name = "data-encoding"
 version = "2.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4583a4551df46e2792f82ceeac45e850d2e2d5debba0b91f102385cda5b11f06"
-
-[[package]]
-name = "der"
-version = "0.7.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7c1832837b905bbfb5101e07cc24c8deddf52f93225eee6ead5f4d63d53ddcb"
-dependencies = [
- "const-oid",
- "zeroize",
-]
 
 [[package]]
 name = "derive_more"
@@ -2597,25 +2577,24 @@ dependencies = [
 
 [[package]]
 name = "ed25519"
-version = "2.2.3"
+version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "115531babc129696a58c64a4fef0a8bf9e9698629fb97e9e40767d235cfbcd53"
+checksum = "29fcf32e6c73d1079f83ab4d782de2d81620346a5f38c6237a86a22f8368980a"
 dependencies = [
- "pkcs8",
  "signature",
 ]
 
 [[package]]
 name = "ed25519-dalek"
-version = "2.2.0"
+version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "70e796c081cee67dc755e1a36a0a172b897fab85fc3f6bc48307991f64e4eca9"
+checksum = "6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de"
 dependencies = [
  "curve25519-dalek",
  "ed25519",
- "rand_core 0.6.4",
- "serde",
- "sha2",
+ "rand_core 0.10.1",
+ "sha2 0.11.3",
+ "signature",
  "subtle",
  "zeroize",
 ]
@@ -3029,9 +3008,9 @@ dependencies = [
 
 [[package]]
 name = "fiat-crypto"
-version = "0.2.9"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28dea519a9695b9977216879a3ebfddf92f1c08c05d984f8996aecd6ecdc811d"
+checksum = "64cd1e32ddd350061ae6edb1b082d7c54915b5c672c389143b9a63403a109f24"
 
 [[package]]
 name = "find-msvc-tools"
@@ -3304,10 +3283,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
 dependencies = [
  "cfg-if",
- "js-sys",
  "libc",
  "r-efi 6.0.0",
- "wasm-bindgen",
 ]
 
 [[package]]
@@ -4147,8 +4124,9 @@ checksum = "7a79a3332a6609480d7d0c9eab957bca6b455b91bb84e66d19f5ff66294b85b8"
 [[package]]
 name = "libasp"
 version = "1.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Streaming-Protocol?branch=main#b032493bc04a3a0c2abc1dc063546df328544f4a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Streaming-Protocol?branch=main#62740b8bd379b2d2a754b28ac21cc990dc679114"
 dependencies = [
+ "alice-det-math",
  "base64 0.22.1",
  "bytemuck",
  "flatbuffers",
@@ -4625,18 +4603,6 @@ dependencies = [
  "cfg_aliases 0.2.2",
  "libc",
  "memoffset",
-]
-
-[[package]]
-name = "nix"
-version = "0.31.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
-dependencies = [
- "bitflags 2.13.2",
- "cfg-if",
- "cfg_aliases 0.2.2",
- "libc",
 ]
 
 [[package]]
@@ -5357,16 +5323,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "pkcs8"
-version = "0.10.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f950b2377845cebe5cf8b5165cb3cc1a5e0fa5cfa3e1f7f55707d8fd82e0a7b7"
-dependencies = [
- "der",
- "spki",
-]
-
-[[package]]
 name = "pkg-config"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5711,6 +5667,12 @@ checksum = "76afc826de14238e6e8c374ddcc1fa19e374fd8dd986b0d2af0d02377261d83c"
 dependencies = [
  "getrandom 0.3.4",
 ]
+
+[[package]]
+name = "rand_core"
+version = "0.10.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
 
 [[package]]
 name = "rand_xorshift"
@@ -6371,6 +6333,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "sha2"
+version = "0.11.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
+dependencies = [
+ "cfg-if",
+ "cpufeatures 0.3.1",
+ "digest 0.11.3",
+]
+
+[[package]]
 name = "sharded-slab"
 version = "0.1.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6427,11 +6400,11 @@ dependencies = [
 
 [[package]]
 name = "signature"
-version = "2.2.0"
+version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77549399552de45a898a580c1b41d445bf730df867cc44e6c0233bbc4b8329de"
+checksum = "28d567dcbaf0049cb8ac2608a76cd95ff9e4412e1899d389ee400918ca7537f5"
 dependencies = [
- "rand_core 0.6.4",
+ "rand_core 0.10.1",
 ]
 
 [[package]]
@@ -6596,16 +6569,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "eda41003dc44290527a59b13432d4a0379379fa074b70174882adfbdfd917844"
 dependencies = [
  "bitflags 2.13.2",
-]
-
-[[package]]
-name = "spki"
-version = "0.7.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d91ed6c858b01f942cd56b37a94b3e0a1798290327d1236e4d9cf4eaca44d29d"
-dependencies = [
- "base64ct",
- "der",
 ]
 
 [[package]]
@@ -7228,12 +7191,6 @@ checksum = "cb30dbbd9036155e74adad6812e9898d03ec374946234fbcebd5dfc7b9187b90"
 dependencies = [
  "rustc-hash 2.1.3",
 ]
-
-[[package]]
-name = "typed-path"
-version = "0.13.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9ce898823d8cd0f028662d2f349694b1af0a5cc9be83f1d213a00d3147445e1e"
 
 [[package]]
 name = "typenum"
@@ -8291,12 +8248,12 @@ checksum = "ea6fc2961e4ef194dcbfe56bb845534d0dc8098940c7e5c012a258bfec6701bd"
 
 [[package]]
 name = "x25519-dalek"
-version = "2.0.1"
+version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c7e468321c81fb07fa7f4c636c3972b9100f0346e5b6a9f2bd0603a52f7ed277"
+checksum = "e7e8131a03190127fb2263afc72b322ecadae46b6ff8c6f399ff5d02f5559af6"
 dependencies = [
  "curve25519-dalek",
- "rand_core 0.6.4",
+ "rand_core 0.10.1",
 ]
 
 [[package]]
@@ -8391,7 +8348,7 @@ dependencies = [
  "futures-sink",
  "futures-util",
  "hex",
- "nix 0.29.0",
+ "nix",
  "ordered-stream",
  "rand 0.8.8",
  "serde",
@@ -8563,26 +8520,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "zip"
-version = "9.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e3476fd497ac8af5b1ec7b51acab7bef380f7e8dd8e0487595bafd839417a302"
-dependencies = [
- "constant_time_eq 0.6.1",
- "crc32fast",
- "flate2",
- "getrandom 0.4.3",
- "indexmap",
- "libc",
- "memchr",
- "nix 0.31.3",
- "typed-path",
- "windows-sys 0.61.2",
- "zeroize",
- "zopfli",
-]
-
-[[package]]
 name = "zlib-rs"
 version = "0.6.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8593,18 +8530,6 @@ name = "zmij"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
-
-[[package]]
-name = "zopfli"
-version = "0.8.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aaf7fc5d30c28483d93805c4a5e12b05bbb52407fa67c5f8bd552374cd01fb11"
-dependencies = [
- "bumpalo",
- "crc32fast",
- "log",
- "simd-adler32",
-]
 
 [[package]]
 name = "zstd"

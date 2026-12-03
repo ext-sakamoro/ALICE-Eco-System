@@ -21,8 +21,8 @@ alice-cdn = { git = "https://github.com/ext-sakamoro/ALICE-CDN", branch = "main"
 alice-cache = { git = "https://github.com/ext-sakamoro/ALICE-Cache", branch = "main", version = "0.2" }
 
 # Game Engine Pipeline
-alice-physics = { git = "https://github.com/ext-sakamoro/ALICE-Physics", branch = "main", version = "4" }
-alice-sync = { git = "https://github.com/ext-sakamoro/ALICE-Sync", branch = "main", version = "0.8", features = ["telemetry"] }
+alice-physics = { git = "https://github.com/ext-sakamoro/ALICE-Physics", branch = "main", version = ">=4, <6" }
+alice-sync = { git = "https://github.com/ext-sakamoro/ALICE-Sync", branch = "main", version = "0.10", features = ["telemetry"] }
 
 # Crate bridges (Synth, VCS, Motion, RTOS, Kinematics, Font)
 alice-synth = { git = "https://github.com/ext-sakamoro/ALICE-Synth", branch = "main", version = "0.2.0-dev", features = ["std"] }
@@ -75,8 +75,8 @@ alice-analytics = { git = "https://github.com/ext-sakamoro/ALICE-Analytics", bra
 alice-queue = { git = "https://github.com/ext-sakamoro/ALICE-Queue", branch = "main", version = "0.2" }
 
 # Financial domain bridges
-alice-ledger = { git = "https://github.com/ext-sakamoro/ALICE-Ledger", branch = "main", version = "0.3" }
-alice-risk = { git = "https://github.com/ext-sakamoro/ALICE-Risk", branch = "main", version = "0.2" }
+alice-ledger = { git = "https://github.com/ext-sakamoro/ALICE-Ledger", branch = "main", version = "0.4" }
+alice-risk = { git = "https://github.com/ext-sakamoro/ALICE-Risk", branch = "main", version = "0.3" }
 alice-fix = { git = "https://github.com/ext-sakamoro/ALICE-FIX", branch = "main", version = "0.2" }
 alice-settlement = { git = "https://github.com/ext-sakamoro/ALICE-Settlement", branch = "main", version = "0.2" }
 
@@ -89,7 +89,7 @@ alice-climate = { git = "https://github.com/ext-sakamoro/ALICE-Climate", branch 
 
 # Advanced domain bridges (Path R-U)
 alice-history = { git = "https://github.com/ext-sakamoro/ALICE-History", branch = "main", version = "0.1" }
-alice-presence = { git = "https://github.com/ext-sakamoro/ALICE-Presence", branch = "main", version = "0.2" }
+alice-presence = { git = "https://github.com/ext-sakamoro/ALICE-Presence", branch = "main", version = "0.3" }
 
 # Hardware bridge
 alice-bridge = { git = "https://github.com/ext-sakamoro/ALICE-Bridge", branch = "main", version = "0.2" }
@@ -163,7 +163,7 @@ alice-monitor = { git = "https://github.com/ext-sakamoro/ALICE-Monitor", branch 
 # Science bridges (2026-03 batch)
 alice-chemistry = { git = "https://github.com/ext-sakamoro/ALICE-Chemistry", branch = "main", version = "1", default-features = false }
 alice-optics = { git = "https://github.com/ext-sakamoro/ALICE-Optics", branch = "main", version = "1", default-features = false }
-alice-signal = { git = "https://github.com/ext-sakamoro/ALICE-Signal", branch = "main", version = "1", default-features = false }
+alice-signal = { git = "https://github.com/ext-sakamoro/ALICE-Signal", branch = "main", version = "2", default-features = false }
 
 # Business bridges (2026-03 batch)
 alice-crm = { git = "https://github.com/ext-sakamoro/ALICE-CRM", branch = "main", version = "1", default-features = false }
