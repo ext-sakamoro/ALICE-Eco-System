@@ -13,7 +13,7 @@ repository = "https://github.com/ext-sakamoro/ALICE-Eco-System"
 alice-edge = { git = "https://github.com/ext-sakamoro/ALICE-Edge", branch = "main", version = "0.5", features = ["std"] }
 alice-db = { git = "https://github.com/ext-sakamoro/ALICE-DB", branch = "main", version = "0.7", default-features = false }
 libasp = { git = "https://github.com/ext-sakamoro/ALICE-Streaming-Protocol", branch = "main", version = "1", default-features = false }
-alice-view = { git = "https://github.com/ext-sakamoro/ALICE-View", branch = "main", version = "0.3" }
+alice-view = { git = "https://github.com/ext-sakamoro/ALICE-View", branch = "main", version = "0.4" }
 
 # 3D Asset Delivery Pipeline
 alice-sdf = { git = "https://github.com/ext-sakamoro/ALICE-SDF", branch = "main", version = "7", default-features = false, features = ["destruction"] }

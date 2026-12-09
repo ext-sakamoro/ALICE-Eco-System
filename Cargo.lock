@@ -3,22 +3,6 @@
 version = 4
 
 [[package]]
-name = "ab_glyph"
-version = "0.2.32"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "01c0457472c38ea5bd1c3b5ada5e368271cb550be7a4ca4a0b4634e9913f6cc2"
-dependencies = [
- "ab_glyph_rasterizer",
- "owned_ttf_parser",
-]
-
-[[package]]
-name = "ab_glyph_rasterizer"
-version = "0.1.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "366ffbaa4442f4684d91e2cd7c5ea7c4ed8add41959a31447066e279e432b618"
-
-[[package]]
 name = "accesskit"
 version = "0.25.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -292,7 +276,7 @@ version = "0.2.0"
 source = "git+https://github.com/ext-sakamoro/ALICE-Browser?branch=main#3055c00d640d104bc27935aff53eca61fb803aa9"
 dependencies = [
  "eframe",
- "egui 0.38.0",
+ "egui",
  "env_logger",
  "image",
  "log",
@@ -445,7 +429,7 @@ dependencies = [
 [[package]]
 name = "alice-det-math"
 version = "0.6.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#a53d1d18f43f3777cf8aa43d98b5066efd311cf5"
+source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#53f43408b7d8ec4a9c527f1d8de08a2b478ed2b4"
 dependencies = [
  "bytemuck",
  "wide",
@@ -581,7 +565,7 @@ dependencies = [
 [[package]]
 name = "alice-ephemeris"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#538e33ce251c4043e28855dd056f4fbbe459d144"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#61ea442ee89a87df66f412676f67fc7dc318dd21"
 dependencies = [
  "alice-det-math",
  "alice-ephemeris-os-local",
@@ -590,7 +574,7 @@ dependencies = [
 [[package]]
 name = "alice-ephemeris-os-local"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#538e33ce251c4043e28855dd056f4fbbe459d144"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#61ea442ee89a87df66f412676f67fc7dc318dd21"
 dependencies = [
  "libc",
  "windows-sys 0.59.0",
@@ -721,7 +705,7 @@ dependencies = [
 [[package]]
 name = "alice-lol"
 version = "0.5.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#8f773b2eaa82018f629f9d6d78bdf91eea77913b"
 dependencies = [
  "alice-det-math",
  "alice-lol-layout",
@@ -736,7 +720,7 @@ dependencies = [
 [[package]]
 name = "alice-lol-layout"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#8f773b2eaa82018f629f9d6d78bdf91eea77913b"
 dependencies = [
  "sha2 0.10.9",
 ]
@@ -744,7 +728,7 @@ dependencies = [
 [[package]]
 name = "alice-lol-macro"
 version = "0.4.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#ebca0aef990a8ca90cb2696861dbec9533d6bc90"
+source = "git+https://github.com/ext-sakamoro/ALICE-LOL?branch=main#8f773b2eaa82018f629f9d6d78bdf91eea77913b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -866,7 +850,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-RTOS?branch=main#a3e1c532b03
 [[package]]
 name = "alice-sdf"
 version = "7.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-SDF?branch=main#824beb95a7290e1b3f697fd416ef8f55f7341064"
+source = "git+https://github.com/ext-sakamoro/ALICE-SDF?branch=main#eedaf96b8a9bfe4d7dd2ebb3656d68b8d7a17597"
 dependencies = [
  "alice-det-math",
  "alice-zip",
@@ -1050,8 +1034,8 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Video?branch=main#7939d0ba17
 
 [[package]]
 name = "alice-view"
-version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-View?branch=main#f8f5de4ef45019414f3982223f137c80f5ff9f31"
+version = "0.4.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-View?branch=main#db7019017666f6849490221dab6104f78183170f"
 dependencies = [
  "alice-ephemeris",
  "alice-lol",
@@ -1059,9 +1043,9 @@ dependencies = [
  "anyhow",
  "bytemuck",
  "dirs 5.0.1",
- "egui 0.31.1",
- "egui-wgpu 0.31.1",
- "egui-winit 0.31.1",
+ "egui",
+ "egui-wgpu",
+ "egui-winit",
  "glam",
  "image",
  "log",
@@ -1075,7 +1059,7 @@ dependencies = [
  "tokio",
  "tracing",
  "tracing-subscriber",
- "wgpu 24.0.5",
+ "wgpu 30.0.2",
  "winit",
 ]
 
@@ -1113,7 +1097,7 @@ source = "git+https://github.com/ext-sakamoro/ALICE-WebSocket?branch=main#f15332
 [[package]]
 name = "alice-zip"
 version = "0.12.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Zip?branch=main#eccd29bd55eef3644633f00642a63b8e92c27c87"
+source = "git+https://github.com/ext-sakamoro/ALICE-Zip?branch=main#5cd38e0df05276cb093ee3b7ad7cc971af5a94b0"
 dependencies = [
  "alice-det-math",
  "crc",
@@ -2551,22 +2535,12 @@ dependencies = [
 
 [[package]]
 name = "ecolor"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc4feb366740ded31a004a0e4452fbf84e80ef432ecf8314c485210229672fd1"
-dependencies = [
- "bytemuck",
- "emath 0.31.1",
-]
-
-[[package]]
-name = "ecolor"
 version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "aa37fe156f296ffe69bb2a132b513cbe06075b3f8f8157179c06f9ea7b274c05"
 dependencies = [
  "bytemuck",
- "emath 0.38.0",
+ "emath",
 ]
 
 [[package]]
@@ -2602,9 +2576,9 @@ dependencies = [
  "ahash",
  "bytemuck",
  "document-features",
- "egui 0.38.0",
- "egui-wgpu 0.38.0",
- "egui-winit 0.38.0",
+ "egui",
+ "egui-wgpu",
+ "egui-winit",
  "egui_glow",
  "egui_system_font_provider",
  "glutin",
@@ -2638,21 +2612,6 @@ checksum = "7bd50d24b1b75aa817bb0339cb9f2e0e664bdfab1e160a69a0fda9145b77fab2"
 
 [[package]]
 name = "egui"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25dd34cec49ab55d85ebf70139cb1ccd29c977ef6b6ba4fe85489d6877ee9ef3"
-dependencies = [
- "ahash",
- "bitflags 2.13.2",
- "emath 0.31.1",
- "epaint 0.31.1",
- "log",
- "nohash-hasher",
- "profiling",
-]
-
-[[package]]
-name = "egui"
 version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e31ec8afef9124ff0d878187fc02023e61af8823e328bbefd4a4c2b112ca438b"
@@ -2660,8 +2619,8 @@ dependencies = [
  "accesskit",
  "ahash",
  "bitflags 2.13.2",
- "emath 0.38.0",
- "epaint 0.38.0",
+ "emath",
+ "epaint",
  "itertools 0.15.0",
  "log",
  "nohash-hasher",
@@ -2673,25 +2632,6 @@ dependencies = [
 
 [[package]]
 name = "egui-wgpu"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d319dfef570f699b6e9114e235e862a2ddcf75f0d1a061de9e1328d92146d820"
-dependencies = [
- "ahash",
- "bytemuck",
- "document-features",
- "egui 0.31.1",
- "epaint 0.31.1",
- "log",
- "profiling",
- "thiserror 1.0.69",
- "type-map",
- "web-time",
- "wgpu 24.0.5",
-]
-
-[[package]]
-name = "egui-wgpu"
 version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "aa5855839e41b3c9728fe509daa35e0c4f765216d60f93eef9c5b48290eaf63e"
@@ -2699,33 +2639,14 @@ dependencies = [
  "ahash",
  "bytemuck",
  "document-features",
- "egui 0.38.0",
- "epaint 0.38.0",
+ "egui",
+ "epaint",
  "log",
  "profiling",
  "thiserror 2.0.21",
  "type-map",
  "web-time",
  "wgpu 30.0.2",
- "winit",
-]
-
-[[package]]
-name = "egui-winit"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7d9dfbb78fe4eb9c3a39ad528b90ee5915c252e77bbab9d4ebc576541ab67e13"
-dependencies = [
- "ahash",
- "arboard",
- "bytemuck",
- "egui 0.31.1",
- "log",
- "profiling",
- "raw-window-handle",
- "smithay-clipboard",
- "web-time",
- "webbrowser",
  "winit",
 ]
 
@@ -2739,7 +2660,7 @@ dependencies = [
  "arboard",
  "block2 0.6.2",
  "bytemuck",
- "egui 0.38.0",
+ "egui",
  "log",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
@@ -2761,7 +2682,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b9a5431dcfd4e6df7a1fe48c2f00ecb7b82c330eb13ce38f0acc1f00bf53b696"
 dependencies = [
  "bytemuck",
- "egui 0.38.0",
+ "egui",
  "glow 0.17.0",
  "log",
  "profiling",
@@ -2774,7 +2695,7 @@ version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7d0e435ac741aba189ed957a7b8bea58fec696bc06ff719d15e3d37833c987cd"
 dependencies = [
- "epaint 0.38.0",
+ "epaint",
  "fontique",
  "log",
  "poll-promise",
@@ -2788,15 +2709,6 @@ name = "either"
 version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
-
-[[package]]
-name = "emath"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e4cadcff7a5353ba72b7fea76bf2122b5ebdbc68e8155aa56dfdea90083fe1b"
-dependencies = [
- "bytemuck",
-]
 
 [[package]]
 name = "emath"
@@ -2873,33 +2785,15 @@ dependencies = [
 
 [[package]]
 name = "epaint"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "41fcc0f5a7c613afd2dee5e4b30c3e6acafb8ad6f0edb06068811f708a67c562"
-dependencies = [
- "ab_glyph",
- "ahash",
- "bytemuck",
- "ecolor 0.31.1",
- "emath 0.31.1",
- "epaint_default_fonts 0.31.1",
- "log",
- "nohash-hasher",
- "parking_lot",
- "profiling",
-]
-
-[[package]]
-name = "epaint"
 version = "0.38.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "21e2d10b3623c6d8f717d1aade61137eda2a4c40d99d4ddb06395712d3a560ac"
 dependencies = [
  "ahash",
  "bytemuck",
- "ecolor 0.38.0",
- "emath 0.38.0",
- "epaint_default_fonts 0.38.0",
+ "ecolor",
+ "emath",
+ "epaint_default_fonts",
  "font-types",
  "harfrust",
  "log",
@@ -2914,12 +2808,6 @@ dependencies = [
  "unicode-segmentation",
  "vello_cpu",
 ]
-
-[[package]]
-name = "epaint_default_fonts"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc7e7a64c02cf7a5b51e745a9e45f60660a286f151c238b9d397b3e923f5082f"
 
 [[package]]
 name = "epaint_default_fonts"
@@ -5283,16 +5171,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "54a351c59c9045dfd196da7bc84279dbe6d891c2fc0bb19b988de169dd60f1c9"
 dependencies = [
  "libc",
- "windows-sys 0.48.0",
-]
-
-[[package]]
-name = "owned_ttf_parser"
-version = "0.25.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "36820e9051aca1014ddc75770aab4d68bc1e9e632f0f5627c4086bc216fb583b"
-dependencies = [
- "ttf-parser",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -6351,9 +6230,7 @@ version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b6277f0217056f77f1d8f49f2950ac6c278c0d607c45f5ee99328d792ede24ec"
 dependencies = [
- "ab_glyph",
  "log",
- "memmap2",
  "smithay-client-toolkit 0.19.2",
  "tiny-skia",
 ]
@@ -7391,12 +7268,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 
 [[package]]
-name = "ttf-parser"
-version = "0.25.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31"
-
-[[package]]
 name = "tungstenite"
 version = "0.26.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8218,7 +8089,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
