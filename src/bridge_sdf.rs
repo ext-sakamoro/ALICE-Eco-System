@@ -778,6 +778,20 @@ fn classify_sdf2d(node: &Sdf2dNode) -> (u8, f32, f32, bool) {
             let h = (a[1] + ra).max(b[1] + rb) - (a[1] - ra).min(b[1] - rb);
             (13, w, h, true)
         }
+        // the box around every contour point (the filled area lies inside it); no point: empty box
+        Sdf2dNode::FilledOutline { contours } => {
+            let mut pts = contours.iter().flatten();
+            match pts.next() {
+                None => (14, 0.0, 0.0, true),
+                Some(&[x0, y0]) => {
+                    let (min_x, max_x, min_y, max_y) = pts
+                        .fold((x0, x0, y0, y0), |(a, b, c, d), &[x, y]| {
+                            (a.min(x), b.max(x), c.min(y), d.max(y))
+                        });
+                    (14, max_x - min_x, max_y - min_y, true)
+                }
+            }
+        }
     }
 }
 
@@ -1147,6 +1161,30 @@ mod tests {
         assert!((desc.bound_width - 4.0).abs() < f32::EPSILON);
         assert!((desc.bound_height - 2.0).abs() < f32::EPSILON);
         assert!(desc.is_leaf);
+    }
+
+    #[test]
+    fn test_sdf_2d_filled_outline_to_view_descriptor() {
+        // two contours: a triangle (0, 0) (4, 0) (0, 3) and a square from (-2, 1) to (-1, 5):
+        // x from -2 to 4, y from 0 to 5
+        let outline = Sdf2dNode::FilledOutline {
+            contours: vec![
+                vec![[0.0, 0.0], [4.0, 0.0], [0.0, 3.0]],
+                vec![[-2.0, 1.0], [-1.0, 1.0], [-1.0, 5.0], [-2.0, 5.0]],
+            ],
+        };
+        let desc = sdf_2d_to_view_descriptor(&outline);
+        assert_eq!(desc.primitive_type, 14);
+        assert!((desc.bound_width - 6.0).abs() < f32::EPSILON);
+        assert!((desc.bound_height - 5.0).abs() < f32::EPSILON);
+        assert!(desc.is_leaf);
+
+        // no contour, and a contour with no point: an empty box, not a panic
+        for contours in [vec![], vec![vec![]]] {
+            let desc = sdf_2d_to_view_descriptor(&Sdf2dNode::FilledOutline { contours });
+            assert_eq!(desc.primitive_type, 14);
+            assert_eq!((desc.bound_width, desc.bound_height), (0.0, 0.0));
+        }
     }
 
     #[test]

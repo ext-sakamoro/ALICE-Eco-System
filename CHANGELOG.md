@@ -5,6 +5,7 @@ All notable changes to ALICE-Eco-System will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- alice-view を 0.4.0 (egui 0.38) へ ttf-parser (RUSTSEC-2026-0192) が lock から外れる 同じ更新で lock の alice-sdf / alice-lol / alice-det-math / alice-zip / alice-ephemeris が各 main へ進む
 - alice-browser を main 3055c00 へ (Cargo.lock のみ) egui 0.38 / accesskit 0.24 への更新で quick-xml 0.30 (RUSTSEC-2026-0194 / 0195) と fxhash (RUSTSEC-2025-0057) が lock から外れる ttf-parser (RUSTSEC-2026-0192) は alice-view の egui 0.31 経由で残り、View の更新で外す gpu-allocator 0.28.0 の windows を wgpu-hal 30 と同じ 0.62.2 に揃える (ALICE-Browser と同じ、dx12 backend の build のため)
 - serde_json を 1.0.157 へ (RUSTSEC-2026-0649 / 0650 / 0659、Cargo.lock、他の依存は動かしていない)
 - serde / serde_core / serde_derive を 1.0.229 から 1.0.230 へ (1.0.229 が取り下げられた、Cargo.lock、他の依存は動かしていない)
@@ -63,6 +64,7 @@ All notable changes to ALICE-Eco-System will be documented in this file.
 - build 生成物の `libbridge_*.rlib` 22 file を追跡対象から外し `.gitignore` に `*.rlib` を追加
 
 ### Fixed
+- `sdf_2d_to_view_descriptor`: alice-sdf の `Sdf2dNode::FilledOutline` を型番号 14 で受ける (全 contour の点を囲む箱、点が無い時は空の箱) alice-sdf main と組むと match が網羅でなく build できなかった
 - crate 索引: ALICE-SDF / ALICE-LOL / ALICE-DetMath / ALICE-Zip / ALICE-Analytics の license を各 Cargo.toml の値 `Apache-2.0` に合わせた (索引は `MIT OR Apache-2.0` のままだった) 索引に無かった public の crate repository の ALICE-Sign (`MIT OR Apache-2.0`) と ALICE-Law (`AGPL-3.0-or-later OR LicenseRef-Commercial`、crates.io には公開しない) を足した `scripts/readme_index.py --online` は 87 行と索引外の public repository 26 個を比べて差 0
 
 ## [0.3.4] - 2026-07-01
