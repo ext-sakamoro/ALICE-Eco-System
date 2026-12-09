@@ -5,6 +5,7 @@ All notable changes to ALICE-Eco-System will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- alice-browser を main 3055c00 へ (Cargo.lock のみ) egui 0.38 / accesskit 0.24 への更新で quick-xml 0.30 (RUSTSEC-2026-0194 / 0195) と fxhash (RUSTSEC-2025-0057) が lock から外れる ttf-parser (RUSTSEC-2026-0192) は alice-view の egui 0.31 経由で残り、View の更新で外す gpu-allocator 0.28.0 の windows を wgpu-hal 30 と同じ 0.62.2 に揃える (ALICE-Browser と同じ、dx12 backend の build のため)
 - serde_json を 1.0.157 へ (RUSTSEC-2026-0649 / 0650 / 0659、Cargo.lock、他の依存は動かしていない)
 - serde / serde_core / serde_derive を 1.0.229 から 1.0.230 へ (1.0.229 が取り下げられた、Cargo.lock、他の依存は動かしていない)
 - bincode (RUSTSEC-2025-0141、保守されていない) が依存の graph から無くなった lock の alice-token を main fc1bbc8 (1.0.1、bincode 1.3.3 を引かない) に、alice-sdf を main 62de0060 (bincode 2.0.1 を引かない) に上げ、alice-sdf が要る alice-det-math を 9b6538aa に (src の変更なし、conformance の文書だけ) 他の package は動かしていない alice-sdf の semantics identifier が変わるので、`deliver_asset` がメモリ上に作る .asdf の header の識別子 (byte 16..48) は新しい alice-sdf のものになる header の他の field と本体の bytes は変わらない (fixture の試験は本体と header を固定し、識別子は lock の alice-sdf の `SDF_SEMANTICS_ID` と比べる)
