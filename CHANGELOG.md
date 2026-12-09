@@ -20,6 +20,7 @@ All notable changes to ALICE-Eco-System will be documented in this file.
 - `docs/DEMOS.md`: 3 本の pipeline demo (`cargo run` / `sdf_delivery` / `game_pipeline`) の説明を README から移した build には隣に置く公開の sibling の repository が要ることを書いた (公開されていない crate を使う bridge は下の Removed で外した)
 
 ### Changed
+- rust-toolchain.toml を 1.92.0 から 1.98.1 へ (alice-browser の egui 0.38 が rustc 1.95 以上を要求する)
 - 依存: alice-sync の要求を `"0.10"` に、alice-ledger を `"0.4"` に、alice-risk を `"0.3"` に、alice-presence を `"0.3"` に、alice-signal を `"2"` に上げ、alice-physics の要求を `">=4, <6"` に広げ (lock は 4.0.0 のまま、5.0.0 でも解決できる)、lock の ext-sakamoro の git package をすべて各 main に揃えた (alice-sign 0.3.1 が 1 版だけ link される、alice-fix は 38194b8) 上げた crate の鍵と署名の型は alice-sign 0.3 のものになるが、この crate の bridge はそれらの型を直接使わないので src は変わらない
 - **破壊的変更 (0.4.0)**: `bridge_simd` の `simd_to_physics_gravity` / `simd_to_sdf_distances` / `simd_to_ml_weights` は `Result<_, alice_simd::CapacityOverflow>` を返す alice-simd 2.0.0 の `AlignedVec` が拡張で panic せず error を返すようになったのに合わせ、配置できない大きさ (`usize::MAX` 個など) を panic でなく値で返す 値の計算と bit は変わらない
 - `deliver_asset` がメモリ上に作る .asdf の本体を bincode 1 でなく alice-serial の bincode1 (bincode 1 の layout、上限 256 MiB) で書く bytes は同じ: 変更前に bincode 1.3.3 で書いた 4 本の fixture (`tests/fixtures/asdf_delivery`、球 / 2 形の面 / smooth・subtract・rotate の木 / 40 段の union の鎖) がそのまま通る 符号化は `encode_asdf` に分けた (挙動は同じ) bincode の依存を外した (lock の alice-token と alice-sdf がまだ bincode を引くので、次の変更で上げる)
