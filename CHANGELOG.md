@@ -5,6 +5,7 @@ All notable changes to ALICE-Eco-System will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- `scripts/lock_audit.py` と試験、`.github/workflows/lock-audit.yml` を追加: 追跡している Cargo.lock を cargo audit で読み、脆弱性と unmaintained / unsound の通知で fail する (main / ci/ の push と週 1 回) 受け入れは `.cargo/audit.toml` に期限と理由を書いた行だけ: paste 1.0.15 (RUSTSEC-2024-0436、wgpu-hal / metal 経由) と zvariant 5.15.1 / zbus_names 4.3.5 / zvariant_derive 5.15.1 (RUSTSEC-2026-0370 / 0371 / 0372、egui-winit の Linux の画面読み上げ対応 accesskit_unix 経由、どれも最新版) を 2027-03-09 まで preflight も今の生成器で作り直す
 - alice-view を 0.4.0 (egui 0.38) へ ttf-parser (RUSTSEC-2026-0192) が lock から外れる 同じ更新で lock の alice-sdf / alice-lol / alice-det-math / alice-zip / alice-ephemeris が各 main へ進む
 - alice-browser を main 3055c00 へ (Cargo.lock のみ) egui 0.38 / accesskit 0.24 への更新で quick-xml 0.30 (RUSTSEC-2026-0194 / 0195) と fxhash (RUSTSEC-2025-0057) が lock から外れる ttf-parser (RUSTSEC-2026-0192) は alice-view の egui 0.31 経由で残り、View の更新で外す gpu-allocator 0.28.0 の windows を wgpu-hal 30 と同じ 0.62.2 に揃える (ALICE-Browser と同じ、dx12 backend の build のため)
 - serde_json を 1.0.157 へ (RUSTSEC-2026-0649 / 0650 / 0659、Cargo.lock、他の依存は動かしていない)
